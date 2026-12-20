@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <rect width="1200" height="420" fill="#0A1F44"/>
+  <text x="600" y="52" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">How NorthProof verifies</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#FFFFFF">
+    <rect x="40" y="110" width="190" height="110" rx="14" fill="#12295C" stroke="#C9A227" stroke-width="2"/>
+    <text x="135" y="152" text-anchor="middle" font-weight="700">Source .np</text>
+    <text x="135" y="182" text-anchor="middle" fill="#A9BCD9">fn + contracts</text>
+    <rect x="290" y="110" width="190" height="110" rx="14" fill="#12295C" stroke="#C9A227" stroke-width="2"/>
+    <text x="385" y="152" text-anchor="middle" font-weight="700">Lexer + Parser</text>
+    <text x="385" y="182" text-anchor="middle" fill="#A9BCD9">typed AST</text>
+    <rect x="540" y="70" width="250" height="90" rx="14" fill="#12295C" stroke="#C9A227" stroke-width="2"/>
+    <text x="665" y="108" text-anchor="middle" font-weight="700">Interval analysis</text>
+    <text x="665" y="136" text-anchor="middle" fill="#A9BCD9">div-zero · index · overflow</text>
+    <rect x="540" y="190" width="250" height="90" rx="14" fill="#12295C" stroke="#C9A227" stroke-width="2"/>
+    <text x="665" y="228" text-anchor="middle" font-weight="700">Bounded checker</text>
+    <text x="665" y="256" text-anchor="middle" fill="#A9BCD9">paths + exhaustive inputs</text>
+    <rect x="850" y="70" width="300" height="90" rx="14" fill="#12295C" stroke="#3FA46A" stroke-width="2"/>
+    <text x="1000" y="108" text-anchor="middle" font-weight="700">Proved + certificate</text>
+    <text x="1000" y="136" text-anchor="middle" fill="#A9BCD9">independent re-check</text>
+    <rect x="850" y="190" width="300" height="90" rx="14" fill="#12295C" stroke="#D9534F" stroke-width="2"/>
+    <text x="1000" y="228" text-anchor="middle" font-weight="700">Counterexample</text>
+    <text x="1000" y="256" text-anchor="middle" fill="#A9BCD9">concrete failing inputs</text>
+    <rect x="540" y="310" width="610" height="70" rx="14" fill="#12295C" stroke="#5B7DB1" stroke-width="2"/>
+    <text x="845" y="352" text-anchor="middle">Interpreter · Python compiler · REPL · CLI</text>
+  </g>
+  <g stroke="#C9A227" stroke-width="3" fill="none">
+    <path d="M230 165 H285"/><path d="M480 150 L535 120"/><path d="M480 180 L535 230"/>
+    <path d="M790 115 H845"/><path d="M790 235 H845"/><path d="M665 280 V305"/>
+  </g>
+</svg>
