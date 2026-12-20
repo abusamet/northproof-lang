@@ -1,0 +1,7 @@
+# Deliberately buggy: b can be zero. The verifier must reject this
+# and produce a concrete counterexample.
+fn buggy_div(a: int, b: int) -> int
+    ensures result >= 0
+{
+    return a / b;
+}

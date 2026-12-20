@@ -1,0 +1,28 @@
+# Binary search over a sorted array.
+# Returns the index of target, or -1 when absent.
+# (Sortedness itself is a caller obligation documented here;
+#  the bounded checker explores sorted arrays.)
+fn binary_search(arr: array[int], target: int) -> int
+    requires len(arr) <= 1000
+    ensures result >= -1
+    ensures result < len(arr)
+{
+    let lo = 0;
+    let hi = len(arr) - 1;
+    while lo <= hi
+        invariant lo >= 0
+        invariant hi < len(arr)
+        decreases hi - lo + 1
+    {
+        let mid = lo + (hi - lo) / 2;
+        if arr[mid] == target {
+            return mid;
+        }
+        if arr[mid] < target {
+            lo = mid + 1;
+        } else {
+            hi = mid - 1;
+        }
+    }
+    return -1;
+}

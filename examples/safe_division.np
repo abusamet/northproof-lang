@@ -1,0 +1,11 @@
+# Safe division: the divisor can never be zero.
+fn safe_div(a: int, b: int) -> int
+    requires b >= 1
+    requires b <= 100
+    requires a >= 0
+    requires a <= 10000
+    ensures result >= 0
+    ensures result <= a
+{
+    return a / b;
+}
